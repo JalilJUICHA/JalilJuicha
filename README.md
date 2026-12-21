@@ -7,9 +7,9 @@
 
 
 
- 🔭 Tech-Diplomacy innovator 
+ 🔭 Tech-Diplomacy 
 
-  🌱 
+  🌱 Energy - IOT Devices 
  
-  👯 I’m looking to collaborate 
+  👯 IOT - Vibe CODING
 
